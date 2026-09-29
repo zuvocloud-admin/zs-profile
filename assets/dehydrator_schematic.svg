@@ -1,0 +1,198 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" width="100%" height="100%">
+  <defs>
+    <linearGradient id="chamberGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </linearGradient>
+    <linearGradient id="trayGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="50%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="heatFlow" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#ef4444" stop-opacity="0.8"/>
+      <stop offset="40%" stop-color="#f97316" stop-opacity="0.6"/>
+      <stop offset="70%" stop-color="#eab308" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="accentGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+    <pattern id="meshPattern" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="5" r="1.5" fill="#64748b" opacity="0.6"/>
+    </pattern>
+  </defs>
+
+  <!-- Background Tech Grid Frame -->
+  <rect x="20" y="20" width="860" height="610" rx="24" fill="#0b1120" stroke="#1e293b" stroke-width="2"/>
+  
+  <!-- Outer Dehydrator Stainless Body -->
+  <rect x="220" y="90" width="460" height="470" rx="16" fill="url(#chamberGrad)" stroke="#38bdf8" stroke-width="2" stroke-opacity="0.4"/>
+  <rect x="235" y="105" width="430" height="440" rx="12" fill="#090d16" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Heat Flow Air Column Backing -->
+  <rect x="260" y="130" width="380" height="380" fill="url(#heatFlow)" rx="8" opacity="0.45"/>
+
+  <!-- Trays (8 Tiers with Perforated Stainless Mesh) -->
+  <!-- Tray 1 -->
+  <g class="schematic-tray" transform="translate(255, 140)">
+    <rect x="0" y="0" width="390" height="28" rx="5" fill="url(#trayGrad)" stroke="#64748b" stroke-width="1"/>
+    <rect x="5" y="4" width="380" height="20" fill="url(#meshPattern)"/>
+    <ellipse cx="60" cy="14" rx="12" ry="7" fill="#f87171" opacity="0.9"/>
+    <ellipse cx="140" cy="14" rx="14" ry="8" fill="#fb923c" opacity="0.9"/>
+    <ellipse cx="220" cy="14" rx="13" ry="7" fill="#34d399" opacity="0.8"/>
+    <ellipse cx="300" cy="14" rx="14" ry="8" fill="#facc15" opacity="0.9"/>
+  </g>
+
+  <!-- Tray 2 -->
+  <g class="schematic-tray" transform="translate(255, 185)">
+    <rect x="0" y="0" width="390" height="28" rx="5" fill="url(#trayGrad)" stroke="#64748b" stroke-width="1"/>
+    <rect x="5" y="4" width="380" height="20" fill="url(#meshPattern)"/>
+    <ellipse cx="80" cy="14" rx="13" ry="7" fill="#facc15" opacity="0.9"/>
+    <ellipse cx="160" cy="14" rx="12" ry="7" fill="#f87171" opacity="0.9"/>
+    <ellipse cx="240" cy="14" rx="15" ry="8" fill="#fb923c" opacity="0.9"/>
+    <ellipse cx="320" cy="14" rx="13" ry="7" fill="#34d399" opacity="0.8"/>
+  </g>
+
+  <!-- Tray 3 -->
+  <g class="schematic-tray" transform="translate(255, 230)">
+    <rect x="0" y="0" width="390" height="28" rx="5" fill="url(#trayGrad)" stroke="#64748b" stroke-width="1"/>
+    <rect x="5" y="4" width="380" height="20" fill="url(#meshPattern)"/>
+    <ellipse cx="50" cy="14" rx="14" ry="8" fill="#fb923c" opacity="0.9"/>
+    <ellipse cx="130" cy="14" rx="13" ry="7" fill="#34d399" opacity="0.8"/>
+    <ellipse cx="210" cy="14" rx="13" ry="7" fill="#f87171" opacity="0.9"/>
+    <ellipse cx="290" cy="14" rx="14" ry="8" fill="#facc15" opacity="0.9"/>
+  </g>
+
+  <!-- Tray 4 -->
+  <g class="schematic-tray" transform="translate(255, 275)">
+    <rect x="0" y="0" width="390" height="28" rx="5" fill="url(#trayGrad)" stroke="#64748b" stroke-width="1"/>
+    <rect x="5" y="4" width="380" height="20" fill="url(#meshPattern)"/>
+    <ellipse cx="70" cy="14" rx="12" ry="7" fill="#f87171" opacity="0.9"/>
+    <ellipse cx="150" cy="14" rx="14" ry="8" fill="#facc15" opacity="0.9"/>
+    <ellipse cx="230" cy="14" rx="13" ry="7" fill="#34d399" opacity="0.8"/>
+    <ellipse cx="310" cy="14" rx="14" ry="8" fill="#fb923c" opacity="0.9"/>
+  </g>
+
+  <!-- Tray 5 -->
+  <g class="schematic-tray" transform="translate(255, 320)">
+    <rect x="0" y="0" width="390" height="28" rx="5" fill="url(#trayGrad)" stroke="#64748b" stroke-width="1"/>
+    <rect x="5" y="4" width="380" height="20" fill="url(#meshPattern)"/>
+    <ellipse cx="90" cy="14" rx="14" ry="8" fill="#34d399" opacity="0.8"/>
+    <ellipse cx="170" cy="14" rx="13" ry="7" fill="#f87171" opacity="0.9"/>
+    <ellipse cx="250" cy="14" rx="14" ry="8" fill="#fb923c" opacity="0.9"/>
+    <ellipse cx="330" cy="14" rx="13" ry="7" fill="#facc15" opacity="0.9"/>
+  </g>
+
+  <!-- Tray 6 -->
+  <g class="schematic-tray" transform="translate(255, 365)">
+    <rect x="0" y="0" width="390" height="28" rx="5" fill="url(#trayGrad)" stroke="#64748b" stroke-width="1"/>
+    <rect x="5" y="4" width="380" height="20" fill="url(#meshPattern)"/>
+    <ellipse cx="60" cy="14" rx="13" ry="7" fill="#fb923c" opacity="0.9"/>
+    <ellipse cx="140" cy="14" rx="14" ry="8" fill="#facc15" opacity="0.9"/>
+    <ellipse cx="220" cy="14" rx="12" ry="7" fill="#f87171" opacity="0.9"/>
+    <ellipse cx="300" cy="14" rx="13" ry="7" fill="#34d399" opacity="0.8"/>
+  </g>
+
+  <!-- Bottom Heating Element & Blower Compartment -->
+  <rect x="250" y="415" width="400" height="110" rx="8" fill="#131c31" stroke="#334155" stroke-width="1.5"/>
+  
+  <!-- Ceramic PTC Heating Coils -->
+  <path d="M 280 445 Q 295 430, 310 445 T 340 445 T 370 445 T 400 445 T 430 445 T 460 445 T 490 445 T 520 445 T 550 445 T 580 445 T 610 445" 
+        fill="none" stroke="#f43f5e" stroke-width="5" stroke-linecap="round" filter="url(#glow)"/>
+  <path d="M 280 460 Q 295 445, 310 460 T 340 460 T 370 460 T 400 460 T 430 460 T 460 460 T 490 460 T 520 460 T 550 460 T 580 460 T 610 460" 
+        fill="none" stroke="#fb923c" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Centrifugal Air Blower Fan -->
+  <circle cx="450" cy="495" r="24" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+  <circle cx="450" cy="495" r="8" fill="#38bdf8"/>
+  <line x1="450" y1="471" x2="450" y2="519" stroke="#94a3b8" stroke-width="3"/>
+  <line x1="426" y1="495" x2="474" y2="495" stroke="#94a3b8" stroke-width="3"/>
+  <line x1="433" y1="478" x2="467" y2="512" stroke="#94a3b8" stroke-width="2.5"/>
+  <line x1="433" y1="512" x2="467" y2="478" stroke="#94a3b8" stroke-width="2.5"/>
+
+  <!-- Dynamic Airflow Vector Arrows (Upward Convection) -->
+  <g stroke="#10b981" stroke-width="2.5" fill="none" opacity="0.85">
+    <path d="M 245 420 C 240 300, 245 220, 250 140" marker-end="url(#arrow)"/>
+    <path d="M 655 420 C 660 300, 655 220, 650 140"/>
+    <path d="M 330 395 L 330 375 M 330 350 L 330 330 M 330 305 L 330 285"/>
+    <path d="M 450 395 L 450 375 M 450 350 L 450 330 M 450 305 L 450 285"/>
+    <path d="M 570 395 L 570 375 M 570 350 L 570 330 M 570 305 L 570 285"/>
+  </g>
+
+  <!-- Top Moisture Exhaust & Damper -->
+  <path d="M 380 90 L 390 60 L 510 60 L 520 90 Z" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+  <line x1="410" y1="75" x2="490" y2="75" stroke="#06b6d4" stroke-width="3" stroke-linecap="round"/>
+  <!-- Rising steam vapors -->
+  <path d="M 420 50 Q 425 35, 420 20" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3,3" fill="none" opacity="0.7"/>
+  <path d="M 450 52 Q 455 35, 448 18" stroke="#94a3b8" stroke-width="2.5" stroke-dasharray="4,4" fill="none" opacity="0.8"/>
+  <path d="M 480 50 Q 485 35, 478 20" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3,3" fill="none" opacity="0.7"/>
+
+  <!-- Smart PID Digital Control Panel (Right Side) -->
+  <rect x="695" y="140" width="165" height="230" rx="10" fill="#0f172a" stroke="#10b981" stroke-width="2"/>
+  <rect x="710" y="155" width="135" height="55" rx="6" fill="#020617" stroke="#1e293b" stroke-width="1"/>
+  <text x="718" y="180" font-family="'JetBrains Mono', monospace" font-size="11" fill="#94a3b8">CHAMBER TEMP</text>
+  <text x="718" y="202" font-family="'JetBrains Mono', monospace" font-size="20" font-weight="bold" fill="#10b981">62.5 °C</text>
+  
+  <rect x="710" y="220" width="135" height="55" rx="6" fill="#020617" stroke="#1e293b" stroke-width="1"/>
+  <text x="718" y="243" font-family="'JetBrains Mono', monospace" font-size="11" fill="#94a3b8">REL. HUMIDITY</text>
+  <text x="718" y="265" font-family="'JetBrains Mono', monospace" font-size="20" font-weight="bold" fill="#38bdf8">14.2 %</text>
+  
+  <rect x="710" y="285" width="135" height="35" rx="6" fill="#020617" stroke="#1e293b" stroke-width="1"/>
+  <text x="718" y="307" font-family="'JetBrains Mono', monospace" font-size="11" fill="#facc15">AIR VEL: 1.8 m/s</text>
+  
+  <circle cx="730" cy="345" r="10" fill="#10b981"/>
+  <text x="748" y="349" font-family="sans-serif" font-size="10" font-weight="bold" fill="#e2e8f0">PID ACTIVE</text>
+
+  <!-- Interactive Callout Pins & Labels -->
+  <!-- Pin 1: Exhaust -->
+  <g class="hotspot" data-target="exhaust">
+    <circle cx="370" cy="75" r="14" fill="#06b6d4" filter="url(#glow)"/>
+    <circle cx="370" cy="75" r="8" fill="#ffffff"/>
+    <text x="366" y="79" font-family="sans-serif" font-size="11" font-weight="bold" fill="#0f172a">1</text>
+    <path d="M 350 75 L 140 75" stroke="#06b6d4" stroke-width="1.5" stroke-dasharray="4,4"/>
+    <rect x="35" y="58" width="135" height="34" rx="6" fill="#1e293b" stroke="#06b6d4" stroke-width="1"/>
+    <text x="45" y="79" font-family="sans-serif" font-size="11" font-weight="600" fill="#f1f5f9">Moisture Exhaust</text>
+  </g>
+
+  <!-- Pin 2: Trays -->
+  <g class="hotspot" data-target="trays">
+    <circle cx="215" cy="230" r="14" fill="#10b981" filter="url(#glow)"/>
+    <circle cx="215" cy="230" r="8" fill="#ffffff"/>
+    <text x="211" y="234" font-family="sans-serif" font-size="11" font-weight="bold" fill="#0f172a">2</text>
+    <path d="M 200 230 L 140 230" stroke="#10b981" stroke-width="1.5" stroke-dasharray="4,4"/>
+    <rect x="35" y="213" width="135" height="34" rx="6" fill="#1e293b" stroke="#10b981" stroke-width="1"/>
+    <text x="45" y="234" font-family="sans-serif" font-size="11" font-weight="600" fill="#f1f5f9">SS 304 Food Trays</text>
+  </g>
+
+  <!-- Pin 3: Heating System -->
+  <g class="hotspot" data-target="heater">
+    <circle cx="215" cy="455" r="14" fill="#f43f5e" filter="url(#glow)"/>
+    <circle cx="215" cy="455" r="8" fill="#ffffff"/>
+    <text x="211" y="459" font-family="sans-serif" font-size="11" font-weight="bold" fill="#0f172a">3</text>
+    <path d="M 200 455 L 140 455" stroke="#f43f5e" stroke-width="1.5" stroke-dasharray="4,4"/>
+    <rect x="35" y="438" width="135" height="34" rx="6" fill="#1e293b" stroke="#f43f5e" stroke-width="1"/>
+    <text x="45" y="459" font-family="sans-serif" font-size="11" font-weight="600" fill="#f1f5f9">PTC Heating Grid</text>
+  </g>
+
+  <!-- Pin 4: PID Controller -->
+  <g class="hotspot" data-target="controller">
+    <circle cx="778" cy="120" r="14" fill="#f59e0b" filter="url(#glow)"/>
+    <circle cx="778" cy="120" r="8" fill="#ffffff"/>
+    <text x="774" y="124" font-family="sans-serif" font-size="11" font-weight="bold" fill="#0f172a">4</text>
+    <rect x="695" y="85" width="165" height="30" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1"/>
+    <text x="705" y="105" font-family="sans-serif" font-size="11" font-weight="600" fill="#f1f5f9">Digital PID Controller</text>
+  </g>
+
+  <!-- Bottom Blueprint Technical Label -->
+  <g transform="translate(250, 580)">
+    <text x="0" y="15" font-family="'JetBrains Mono', monospace" font-size="12" fill="#64748b">INNOVATION SCHEMATIC: DUAL-CONVECTIVE FOOD DEHYDRATOR MK-IV</text>
+    <text x="0" y="32" font-family="sans-serif" font-size="11" fill="#94a3b8">Lead Designer: Nandini Saini | Bundelkhand University | INNOVA-THON 2024 (3rd Prize)</text>
+  </g>
+</svg>

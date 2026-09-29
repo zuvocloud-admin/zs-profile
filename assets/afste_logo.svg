@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 80" width="200" height="80">
+  <defs>
+    <linearGradient id="afsteGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#065f46"/>
+      <stop offset="100%" stop-color="#022c22"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="192" height="72" rx="14" fill="url(#afsteGrad)" stroke="#10b981" stroke-width="2"/>
+  <circle cx="36" cy="40" r="20" fill="#047857"/>
+  <!-- Leaf and beaker icon -->
+  <path d="M 36 26 C 45 28, 48 38, 42 46 C 36 42, 34 34, 36 26 Z" fill="#34d399"/>
+  <path d="M 36 26 C 27 28, 24 38, 30 46 C 36 42, 38 34, 36 26 Z" fill="#6ee7b7" opacity="0.8"/>
+  <text x="70" y="36" font-family="'Outfit', sans-serif" font-weight="800" font-size="18" fill="#ffffff" letter-spacing="1">AFSTE</text>
+  <text x="70" y="52" font-family="'Inter', sans-serif" font-weight="600" font-size="9" fill="#6ee7b7">ASSOCIATION OF FOOD SCIENTISTS</text>
+  <text x="70" y="63" font-family="'Inter', sans-serif" font-weight="500" font-size="8" fill="#a7f3d0">&amp; TECHNOLOGISTS, INDIA</text>
+</svg>
